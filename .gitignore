@@ -1,0 +1,26 @@
+node_modules/
+frontend/node_modules
+data/derived/
+data/raw/
+__pycache__/
+.env
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Node dependencies
+node_modules/
+
+# Operating system
+.DS_Store
+Thumbs.db
